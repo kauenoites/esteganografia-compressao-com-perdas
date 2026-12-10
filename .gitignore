@@ -1,0 +1,35 @@
+# Ambiente virtual e caches do Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Conjunto de dados e midias (grandes; obtenha nas fontes indicadas no README)
+dataset/
+*.tif
+*.tiff
+*.bmp
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.avi
+*.mkv
+*.mov
+*.y4m
+*.yuv
+*.mp3
+*.mp4
+*.jpg
+*.jpeg
+
+# Temporarios
+tmp/
+temp/
+*.tmp
+
+# Editores e sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,10 @@
+numpy==2.4.4
+scipy==1.17.1
+Pillow==12.1.1
+
+# FFmpeg não é um pacote pip — precisa estar instalado no sistema.
+# Versão usada para gerar os resultados deste README: ffmpeg 6.1.1
+# (Ubuntu). Rode `ffmpeg -version` e registre a versão que você usar
+# no capítulo de Metodologia — encoders diferentes (ou até versões
+# diferentes do mesmo encoder) produzem curvas de quantização
+# ligeiramente diferentes, o que pode alterar os valores de BER.
